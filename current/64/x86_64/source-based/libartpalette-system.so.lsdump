@@ -279,7 +279,7 @@
    "name" : "char[26]",
    "referenced_type" : "_ZTIc",
    "size" : 26,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 8,
@@ -439,7 +439,7 @@
    "name" : "char[47]",
    "referenced_type" : "_ZTIc",
    "size" : 47,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 1,
@@ -919,6 +919,9 @@
   },
   {
    "name" : "PaletteTraceIntegerValue"
+  },
+  {
+   "name" : "PaletteWaitPrivateWithBlockerHint"
   },
   {
    "name" : "PaletteWriteCrashThreadStacks"
@@ -2316,6 +2319,10 @@
     {
      "enum_field_value" : -2147483640,
      "name" : "android::UNEXPECTED_NULL"
+    },
+    {
+     "enum_field_value" : -2147483639,
+     "name" : "android::FROZEN_OBJECT"
     }
    ],
    "linker_set_key" : "_ZTIN7android15$ALREADY_EXISTSE",
@@ -10338,6 +10345,27 @@
    "source_file" : "art/libartpalette/include/palette/palette.h"
   },
   {
+   "function_name" : "PaletteWaitPrivateWithBlockerHint",
+   "linker_set_key" : "PaletteWaitPrivateWithBlockerHint",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPj"
+    },
+    {
+     "referenced_type" : "_ZTIj"
+    },
+    {
+     "referenced_type" : "_ZTIPK8timespec"
+    },
+    {
+     "referenced_type" : "_ZTIPNSt3__16atomicIiEE"
+    }
+   ],
+   "return_type" : "_ZTIi",
+   "source_file" : "art/libartpalette/include/palette/palette.h"
+  },
+  {
    "function_name" : "PaletteWriteCrashThreadStacks",
    "linker_set_key" : "PaletteWriteCrashThreadStacks",
    "parameters" :
@@ -10547,6 +10575,14 @@
    "referenced_type" : "_ZTIKN7android4base14unique_fd_implINS0_13DefaultCloserEEE",
    "size" : 8,
    "source_file" : "system/libbase/include/android-base/unique_fd.h"
+  },
+  {
+   "alignment" : 8,
+   "linker_set_key" : "_ZTIRKNSt3__110atomic_refIjEE",
+   "name" : "const std::atomic_ref<unsigned int> &",
+   "referenced_type" : "_ZTIKNSt3__110atomic_refIjEE",
+   "size" : 8,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic_ref.h"
   },
   {
    "alignment" : 8,
@@ -11372,7 +11408,7 @@
    "name" : "const char *const &",
    "referenced_type" : "_ZTIKPKc",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__algorithm/comp.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
   },
   {
    "alignment" : 8,
@@ -11404,7 +11440,7 @@
    "name" : "char *const &",
    "referenced_type" : "_ZTIKPc",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__algorithm/comp.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
   },
   {
    "alignment" : 8,
@@ -11556,7 +11592,7 @@
    "name" : "const char &",
    "referenced_type" : "_ZTIKc",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 8,
@@ -11604,7 +11640,7 @@
    "name" : "const unsigned int &",
    "referenced_type" : "_ZTIKj",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/common_reference.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/enable_if.h"
   },
   {
    "alignment" : 8,
@@ -11612,7 +11648,7 @@
    "name" : "const long &",
    "referenced_type" : "_ZTIKl",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__algorithm/comp.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
   },
   {
    "alignment" : 8,
@@ -11620,7 +11656,7 @@
    "name" : "const unsigned long &",
    "referenced_type" : "_ZTIKm",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__algorithm/comp.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
   },
   {
    "alignment" : 8,
@@ -12638,7 +12674,7 @@
    "name" : "bool &",
    "referenced_type" : "_ZTIb",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__utility/swap.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic_sync.h"
   },
   {
    "alignment" : 8,
@@ -12646,7 +12682,7 @@
    "name" : "char &",
    "referenced_type" : "_ZTIc",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_reference.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 8,
@@ -12662,7 +12698,7 @@
    "name" : "unsigned int &",
    "referenced_type" : "_ZTIj",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/common_reference.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/enable_if.h"
   },
   {
    "alignment" : 8,
@@ -12746,6 +12782,14 @@
    "referenced_type" : "_ZTI11_jthrowable",
    "size" : 8,
    "source_file" : "libnativehelper/include_jni/jni.h"
+  },
+  {
+   "alignment" : 8,
+   "linker_set_key" : "_ZTIP11robust_list",
+   "name" : "robust_list *",
+   "referenced_type" : "_ZTI11robust_list",
+   "size" : 8,
+   "source_file" : "bionic/libc/kernel/uapi/linux/futex.h"
   },
   {
    "alignment" : 8,
@@ -12985,7 +13029,7 @@
    "name" : "char32_t *",
    "referenced_type" : "_ZTIDi",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_class.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_trivially_copyable.h"
   },
   {
    "alignment" : 8,
@@ -12993,7 +13037,7 @@
    "name" : "char16_t *",
    "referenced_type" : "_ZTIDs",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_class.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_trivially_copyable.h"
   },
   {
    "alignment" : 8,
@@ -13001,7 +13045,7 @@
    "name" : "char8_t *",
    "referenced_type" : "_ZTIDu",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_class.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_trivially_copyable.h"
   },
   {
    "alignment" : 8,
@@ -14933,11 +14977,19 @@
   },
   {
    "alignment" : 8,
+   "linker_set_key" : "_ZTIPK8timespec",
+   "name" : "const timespec *",
+   "referenced_type" : "_ZTIK8timespec",
+   "size" : 8,
+   "source_file" : "art/libartpalette/include/palette/palette.h"
+  },
+  {
+   "alignment" : 8,
    "linker_set_key" : "_ZTIPKDi",
    "name" : "const char32_t *",
    "referenced_type" : "_ZTIKDi",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 8,
@@ -14945,7 +14997,7 @@
    "name" : "const char16_t *",
    "referenced_type" : "_ZTIKDs",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 8,
@@ -14953,7 +15005,7 @@
    "name" : "const char8_t *",
    "referenced_type" : "_ZTIKDu",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 8,
@@ -14993,7 +15045,7 @@
    "name" : "const std::__function::__policy *",
    "referenced_type" : "_ZTIKNSt3__110__function8__policyE",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_constructible.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_nothrow_constructible.h"
   },
   {
    "alignment" : 8,
@@ -15173,6 +15225,14 @@
   },
   {
    "alignment" : 8,
+   "linker_set_key" : "_ZTIPKNSt3__113__atomic_baseIiLb0EEE",
+   "name" : "const std::__atomic_base<int, false> *",
+   "referenced_type" : "_ZTIKNSt3__113__atomic_baseIiLb0EEE",
+   "size" : 8,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic.h"
+  },
+  {
+   "alignment" : 8,
    "linker_set_key" : "_ZTIPKNSt3__113__format_spec8__parserIcEE",
    "name" : "const std::__format_spec::__parser<char> *",
    "referenced_type" : "_ZTIKNSt3__113__format_spec8__parserIcEE",
@@ -15301,6 +15361,14 @@
   },
   {
    "alignment" : 8,
+   "linker_set_key" : "_ZTIPKNSt3__117__atomic_ref_baseIjEE",
+   "name" : "const std::__atomic_ref_base<unsigned int> *",
+   "referenced_type" : "_ZTIKNSt3__117__atomic_ref_baseIjEE",
+   "size" : 8,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic_ref.h"
+  },
+  {
+   "alignment" : 8,
    "linker_set_key" : "_ZTIPKNSt3__117__cxx_atomic_implIbNS_22__cxx_atomic_base_implIbEEEE",
    "name" : "const std::__cxx_atomic_impl<bool, std::__cxx_atomic_base_impl<bool>> *",
    "referenced_type" : "_ZTIKNSt3__117__cxx_atomic_implIbNS_22__cxx_atomic_base_implIbEEEE",
@@ -15400,6 +15468,14 @@
    "linker_set_key" : "_ZTIPKNSt3__122__cxx_atomic_base_implIbEE",
    "name" : "const std::__cxx_atomic_base_impl<bool> *",
    "referenced_type" : "_ZTIKNSt3__122__cxx_atomic_base_implIbEE",
+   "size" : 8,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/support/c11.h"
+  },
+  {
+   "alignment" : 8,
+   "linker_set_key" : "_ZTIPKNSt3__122__cxx_atomic_base_implIiEE",
+   "name" : "const std::__cxx_atomic_base_impl<int> *",
+   "referenced_type" : "_ZTIKNSt3__122__cxx_atomic_base_implIiEE",
    "size" : 8,
    "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/support/c11.h"
   },
@@ -15634,6 +15710,14 @@
    "referenced_type" : "_ZTIKNSt3__16__lessIvvEE",
    "size" : 8,
    "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__algorithm/comp.h"
+  },
+  {
+   "alignment" : 8,
+   "linker_set_key" : "_ZTIPKNSt3__16atomicIiEE",
+   "name" : "const std::atomic<int> *",
+   "referenced_type" : "_ZTIKNSt3__16atomicIiEE",
+   "size" : 8,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic.h"
   },
   {
    "alignment" : 8,
@@ -16017,7 +16101,7 @@
    "name" : "const char *",
    "referenced_type" : "_ZTIKc",
    "size" : 8,
-   "source_file" : "libnativehelper/include_jni/jni.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 8,
@@ -16057,7 +16141,7 @@
    "name" : "const unsigned int *",
    "referenced_type" : "_ZTIKj",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_nothrow_destructible.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/copy_cv.h"
   },
   {
    "alignment" : 8,
@@ -16065,7 +16149,7 @@
    "name" : "const long *",
    "referenced_type" : "_ZTIKl",
    "size" : 8,
-   "source_file" : "libnativehelper/include_jni/jni.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__thread/support/pthread.h"
   },
   {
    "alignment" : 8,
@@ -16097,7 +16181,7 @@
    "name" : "const void *",
    "referenced_type" : "_ZTIKv",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_integral.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/conditional.h"
   },
   {
    "alignment" : 8,
@@ -16105,7 +16189,7 @@
    "name" : "const wchar_t *",
    "referenced_type" : "_ZTIKw",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 8,
@@ -16133,9 +16217,33 @@
   },
   {
    "alignment" : 8,
+   "linker_set_key" : "_ZTIPN7android4base10log_detail14EagerEvaluatorIliEE",
+   "name" : "android::base::log_detail::EagerEvaluator<long, int> *",
+   "referenced_type" : "_ZTIN7android4base10log_detail14EagerEvaluatorIliEE",
+   "size" : 8,
+   "source_file" : "system/libbase/include/android-base/logging.h"
+  },
+  {
+   "alignment" : 8,
+   "linker_set_key" : "_ZTIPN7android4base10log_detail14EagerEvaluatorIllEE",
+   "name" : "android::base::log_detail::EagerEvaluator<long, long> *",
+   "referenced_type" : "_ZTIN7android4base10log_detail14EagerEvaluatorIllEE",
+   "size" : 8,
+   "source_file" : "system/libbase/include/android-base/logging.h"
+  },
+  {
+   "alignment" : 8,
    "linker_set_key" : "_ZTIPN7android4base10log_detail7StorageIiEE",
    "name" : "android::base::log_detail::Storage<int> *",
    "referenced_type" : "_ZTIN7android4base10log_detail7StorageIiEE",
+   "size" : 8,
+   "source_file" : "system/libbase/include/android-base/logging.h"
+  },
+  {
+   "alignment" : 8,
+   "linker_set_key" : "_ZTIPN7android4base10log_detail7StorageIlEE",
+   "name" : "android::base::log_detail::Storage<long> *",
+   "referenced_type" : "_ZTIN7android4base10log_detail7StorageIlEE",
    "size" : 8,
    "source_file" : "system/libbase/include/android-base/logging.h"
   },
@@ -16242,6 +16350,14 @@
    "referenced_type" : "_ZTINSt3__110__time_putE",
    "size" : 8,
    "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__locale_dir/time.h"
+  },
+  {
+   "alignment" : 8,
+   "linker_set_key" : "_ZTIPNSt3__110atomic_refIjEE",
+   "name" : "std::atomic_ref<unsigned int> *",
+   "referenced_type" : "_ZTINSt3__110atomic_refIjEE",
+   "size" : 8,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic_ref.h"
   },
   {
    "alignment" : 8,
@@ -16869,6 +16985,14 @@
   },
   {
    "alignment" : 8,
+   "linker_set_key" : "_ZTIPNSt3__117__atomic_ref_baseIjEE",
+   "name" : "std::__atomic_ref_base<unsigned int> *",
+   "referenced_type" : "_ZTINSt3__117__atomic_ref_baseIjEE",
+   "size" : 8,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic_ref.h"
+  },
+  {
+   "alignment" : 8,
    "linker_set_key" : "_ZTIPNSt3__117__cxx_atomic_implIbNS_22__cxx_atomic_base_implIbEEEE",
    "name" : "std::__cxx_atomic_impl<bool, std::__cxx_atomic_base_impl<bool>> *",
    "referenced_type" : "_ZTINSt3__117__cxx_atomic_implIbNS_22__cxx_atomic_base_implIbEEEE",
@@ -17033,7 +17157,7 @@
    "name" : "std::__shared_weak_count *",
    "referenced_type" : "_ZTINSt3__119__shared_weak_countE",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_constructible.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_nothrow_constructible.h"
   },
   {
    "alignment" : 8,
@@ -18193,7 +18317,7 @@
    "name" : "const char **",
    "referenced_type" : "_ZTIPKc",
    "size" : 8,
-   "source_file" : "art/libartpalette/include/palette/palette.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_nothrow_constructible.h"
   },
   {
    "alignment" : 8,
@@ -18201,7 +18325,7 @@
    "name" : "char **",
    "referenced_type" : "_ZTIPc",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__locale_dir/support/linux.h"
+   "source_file" : "bionic/libc/include/unistd.h"
   },
   {
    "alignment" : 8,
@@ -18425,7 +18549,7 @@
    "name" : "char *",
    "referenced_type" : "_ZTIc",
    "size" : 8,
-   "source_file" : "libnativehelper/include_jni/jni.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
   },
   {
    "alignment" : 8,
@@ -18457,7 +18581,7 @@
    "name" : "unsigned char *",
    "referenced_type" : "_ZTIh",
    "size" : 8,
-   "source_file" : "libnativehelper/include_jni/jni.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_trivially_copyable.h"
   },
   {
    "alignment" : 8,
@@ -18465,7 +18589,7 @@
    "name" : "int *",
    "referenced_type" : "_ZTIi",
    "size" : 8,
-   "source_file" : "libnativehelper/include_jni/jni.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__thread/support/pthread.h"
   },
   {
    "alignment" : 8,
@@ -18473,7 +18597,7 @@
    "name" : "unsigned int *",
    "referenced_type" : "_ZTIj",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/detected_or.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_trivially_copyable.h"
   },
   {
    "alignment" : 8,
@@ -18481,7 +18605,7 @@
    "name" : "long *",
    "referenced_type" : "_ZTIl",
    "size" : 8,
-   "source_file" : "libnativehelper/include_jni/jni.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__thread/support/pthread.h"
   },
   {
    "alignment" : 8,
@@ -18513,7 +18637,7 @@
    "name" : "void *",
    "referenced_type" : "_ZTIv",
    "size" : 8,
-   "source_file" : "libnativehelper/include_jni/jni.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_reference.h"
   },
   {
    "alignment" : 8,
@@ -18779,13 +18903,22 @@
    "source_file" : "libnativehelper/include_jni/jni.h"
   },
   {
+   "alignment" : 8,
+   "is_const" : true,
+   "linker_set_key" : "_ZTIK8timespec",
+   "name" : "const timespec",
+   "referenced_type" : "_ZTI8timespec",
+   "size" : 16,
+   "source_file" : "art/libartpalette/include/palette/palette.h"
+  },
+  {
    "alignment" : 4,
    "is_const" : true,
    "linker_set_key" : "_ZTIKDi",
    "name" : "const char32_t",
    "referenced_type" : "_ZTIDi",
    "size" : 4,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_integral.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 8,
@@ -18803,7 +18936,7 @@
    "name" : "const char16_t",
    "referenced_type" : "_ZTIDs",
    "size" : 2,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_integral.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 1,
@@ -18812,7 +18945,7 @@
    "name" : "const char8_t",
    "referenced_type" : "_ZTIDu",
    "size" : 1,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_integral.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 8,
@@ -18830,6 +18963,15 @@
    "name" : "const android::base::log_detail::Storage<int>",
    "referenced_type" : "_ZTIN7android4base10log_detail7StorageIiEE",
    "size" : 4,
+   "source_file" : "system/libbase/include/android-base/logging.h"
+  },
+  {
+   "alignment" : 8,
+   "is_const" : true,
+   "linker_set_key" : "_ZTIKN7android4base10log_detail7StorageIlEE",
+   "name" : "const android::base::log_detail::Storage<long>",
+   "referenced_type" : "_ZTIN7android4base10log_detail7StorageIlEE",
+   "size" : 8,
    "source_file" : "system/libbase/include/android-base/logging.h"
   },
   {
@@ -18875,7 +19017,7 @@
    "name" : "const std::__function::__policy",
    "referenced_type" : "_ZTINSt3__110__function8__policyE",
    "size" : 32,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_constructible.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_nothrow_constructible.h"
   },
   {
    "alignment" : 1,
@@ -18885,6 +19027,15 @@
    "referenced_type" : "_ZTINSt3__110__identityE",
    "size" : 1,
    "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__functional/identity.h"
+  },
+  {
+   "alignment" : 8,
+   "is_const" : true,
+   "linker_set_key" : "_ZTIKNSt3__110atomic_refIjEE",
+   "name" : "const std::atomic_ref<unsigned int>",
+   "referenced_type" : "_ZTINSt3__110atomic_refIjEE",
+   "size" : 8,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic_ref.h"
   },
   {
    "alignment" : 8,
@@ -19254,6 +19405,15 @@
    "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic.h"
   },
   {
+   "alignment" : 4,
+   "is_const" : true,
+   "linker_set_key" : "_ZTIKNSt3__113__atomic_baseIiLb0EEE",
+   "name" : "const std::__atomic_base<int, false>",
+   "referenced_type" : "_ZTINSt3__113__atomic_baseIiLb0EEE",
+   "size" : 4,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic.h"
+  },
+  {
    "alignment" : 2,
    "is_const" : true,
    "linker_set_key" : "_ZTIKNSt3__113__format_spec8__fieldsB8nn220000E",
@@ -19513,6 +19673,15 @@
    "name" : "const reverse_iterator<_Iter>",
    "referenced_type" : "_ZTINSt3__116reverse_iteratorIT_EE",
    "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__iterator/reverse_iterator.h"
+  },
+  {
+   "alignment" : 8,
+   "is_const" : true,
+   "linker_set_key" : "_ZTIKNSt3__117__atomic_ref_baseIjEE",
+   "name" : "const std::__atomic_ref_base<unsigned int>",
+   "referenced_type" : "_ZTINSt3__117__atomic_ref_baseIjEE",
+   "size" : 8,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic_ref.h"
   },
   {
    "alignment" : 1,
@@ -19862,6 +20031,15 @@
    "name" : "const std::__cxx_atomic_base_impl<bool>",
    "referenced_type" : "_ZTINSt3__122__cxx_atomic_base_implIbEE",
    "size" : 1,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/support/c11.h"
+  },
+  {
+   "alignment" : 4,
+   "is_const" : true,
+   "linker_set_key" : "_ZTIKNSt3__122__cxx_atomic_base_implIiEE",
+   "name" : "const std::__cxx_atomic_base_impl<int>",
+   "referenced_type" : "_ZTINSt3__122__cxx_atomic_base_implIiEE",
+   "size" : 4,
    "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/support/c11.h"
   },
   {
@@ -20335,6 +20513,15 @@
    "referenced_type" : "_ZTINSt3__16__lessIvvEE",
    "size" : 1,
    "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__algorithm/comp.h"
+  },
+  {
+   "alignment" : 4,
+   "is_const" : true,
+   "linker_set_key" : "_ZTIKNSt3__16atomicIiEE",
+   "name" : "const std::atomic<int>",
+   "referenced_type" : "_ZTINSt3__16atomicIiEE",
+   "size" : 4,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic.h"
   },
   {
    "alignment" : 8,
@@ -21243,7 +21430,7 @@
    "name" : "const char *const",
    "referenced_type" : "_ZTIPKc",
    "size" : 8,
-   "source_file" : "art/libartpalette/include/palette/palette.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
   },
   {
    "alignment" : 8,
@@ -21297,7 +21484,7 @@
    "name" : "char *const",
    "referenced_type" : "_ZTIPc",
    "size" : 8,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__algorithm/comp.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
   },
   {
    "alignment" : 8,
@@ -21504,7 +21691,7 @@
    "name" : "const bool",
    "referenced_type" : "_ZTIb",
    "size" : 1,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/desugars_to.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/integral_constant.h"
   },
   {
    "alignment" : 1,
@@ -21513,7 +21700,7 @@
    "name" : "const char",
    "referenced_type" : "_ZTIc",
    "size" : 1,
-   "source_file" : "libnativehelper/include_jni/jni.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 8,
@@ -21549,7 +21736,7 @@
    "name" : "const unsigned char",
    "referenced_type" : "_ZTIh",
    "size" : 1,
-   "source_file" : "libnativehelper/include_jni/jni.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/limits"
   },
   {
    "alignment" : 4,
@@ -21558,7 +21745,7 @@
    "name" : "const int",
    "referenced_type" : "_ZTIi",
    "size" : 4,
-   "source_file" : "libnativehelper/include_jni/jni.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/integral_constant.h"
   },
   {
    "alignment" : 4,
@@ -21567,7 +21754,7 @@
    "name" : "const unsigned int",
    "referenced_type" : "_ZTIj",
    "size" : 4,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_nothrow_destructible.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/enable_if.h"
   },
   {
    "alignment" : 8,
@@ -21576,7 +21763,7 @@
    "name" : "const long",
    "referenced_type" : "_ZTIl",
    "size" : 8,
-   "source_file" : "libnativehelper/include_jni/jni.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_convertible.h"
   },
   {
    "alignment" : 8,
@@ -21621,14 +21808,14 @@
    "name" : "const unsigned short",
    "referenced_type" : "_ZTIt",
    "size" : 2,
-   "source_file" : "libnativehelper/include_jni/jni.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/limits"
   },
   {
    "is_const" : true,
    "linker_set_key" : "_ZTIKv",
    "name" : "const void",
    "referenced_type" : "_ZTIv",
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_integral.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/conditional.h"
   },
   {
    "alignment" : 4,
@@ -21637,7 +21824,7 @@
    "name" : "const wchar_t",
    "referenced_type" : "_ZTIw",
    "size" : 4,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_integral.h"
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_same.h"
   },
   {
    "alignment" : 8,
@@ -22504,6 +22691,35 @@
    "source_file" : "bionic/libc/kernel/uapi/linux/uio.h"
   },
   {
+   "alignment" : 8,
+   "fields" :
+   [
+    {
+     "field_name" : "val",
+     "referenced_type" : "_ZTIy"
+    },
+    {
+     "field_name" : "uaddr",
+     "field_offset" : 64,
+     "referenced_type" : "_ZTIy"
+    },
+    {
+     "field_name" : "flags",
+     "field_offset" : 128,
+     "referenced_type" : "_ZTIj"
+    },
+    {
+     "field_name" : "__reserved",
+     "field_offset" : 160,
+     "referenced_type" : "_ZTIj"
+    }
+   ],
+   "linker_set_key" : "_ZTI11futex_waitv",
+   "name" : "futex_waitv",
+   "size" : 24,
+   "source_file" : "bionic/libc/kernel/uapi/linux/futex.h"
+  },
+  {
    "alignment" : 16,
    "fields" :
    [
@@ -22521,6 +22737,20 @@
    "name" : "max_align_t",
    "size" : 32,
    "source_file" : "prebuilts/clang-tools/linux-x86/clang-headers/__stddef_max_align_t.h"
+  },
+  {
+   "alignment" : 8,
+   "fields" :
+   [
+    {
+     "field_name" : "next",
+     "referenced_type" : "_ZTIP11robust_list"
+    }
+   ],
+   "linker_set_key" : "_ZTI11robust_list",
+   "name" : "robust_list",
+   "size" : 8,
+   "source_file" : "bionic/libc/kernel/uapi/linux/futex.h"
   },
   {
    "alignment" : 4,
@@ -23492,6 +23722,30 @@
    "name" : "pthread_rwlock_t",
    "size" : 56,
    "source_file" : "bionic/libc/include/bits/pthread_types.h"
+  },
+  {
+   "alignment" : 8,
+   "fields" :
+   [
+    {
+     "field_name" : "list",
+     "referenced_type" : "_ZTI11robust_list"
+    },
+    {
+     "field_name" : "futex_offset",
+     "field_offset" : 64,
+     "referenced_type" : "_ZTIl"
+    },
+    {
+     "field_name" : "list_op_pending",
+     "field_offset" : 128,
+     "referenced_type" : "_ZTIP11robust_list"
+    }
+   ],
+   "linker_set_key" : "_ZTI16robust_list_head",
+   "name" : "robust_list_head",
+   "size" : 24,
+   "source_file" : "bionic/libc/kernel/uapi/linux/futex.h"
   },
   {
    "alignment" : 8,
@@ -28286,6 +28540,30 @@
   },
   {
    "alignment" : 1,
+   "linker_set_key" : "_ZTIN7android4base10log_detail12StorageTypesIliEE",
+   "name" : "android::base::log_detail::StorageTypes<long, int>",
+   "size" : 1,
+   "source_file" : "system/libbase/include/android-base/logging.h",
+   "template_args" :
+   [
+    "_ZTIl",
+    "_ZTIi"
+   ]
+  },
+  {
+   "alignment" : 1,
+   "linker_set_key" : "_ZTIN7android4base10log_detail12StorageTypesIllEE",
+   "name" : "android::base::log_detail::StorageTypes<long, long>",
+   "size" : 1,
+   "source_file" : "system/libbase/include/android-base/logging.h",
+   "template_args" :
+   [
+    "_ZTIl",
+    "_ZTIl"
+   ]
+  },
+  {
+   "alignment" : 1,
    "linker_set_key" : "_ZTIN7android4base10log_detail13IsCharPointerIiEE",
    "name" : "android::base::log_detail::IsCharPointer<int>",
    "size" : 1,
@@ -28293,6 +28571,17 @@
    "template_args" :
    [
     "_ZTIi"
+   ]
+  },
+  {
+   "alignment" : 1,
+   "linker_set_key" : "_ZTIN7android4base10log_detail13IsCharPointerIlEE",
+   "name" : "android::base::log_detail::IsCharPointer<long>",
+   "size" : 1,
+   "source_file" : "system/libbase/include/android-base/logging.h",
+   "template_args" :
+   [
+    "_ZTIl"
    ]
   },
   {
@@ -28320,6 +28609,54 @@
    ]
   },
   {
+   "alignment" : 8,
+   "fields" :
+   [
+    {
+     "field_name" : "lhs",
+     "referenced_type" : "_ZTIKN7android4base10log_detail7StorageIlEE"
+    },
+    {
+     "field_name" : "rhs",
+     "field_offset" : 64,
+     "referenced_type" : "_ZTIKN7android4base10log_detail7StorageIiEE"
+    }
+   ],
+   "linker_set_key" : "_ZTIN7android4base10log_detail14EagerEvaluatorIliEE",
+   "name" : "android::base::log_detail::EagerEvaluator<long, int>",
+   "size" : 16,
+   "source_file" : "system/libbase/include/android-base/logging.h",
+   "template_args" :
+   [
+    "_ZTIl",
+    "_ZTIi"
+   ]
+  },
+  {
+   "alignment" : 8,
+   "fields" :
+   [
+    {
+     "field_name" : "lhs",
+     "referenced_type" : "_ZTIKN7android4base10log_detail7StorageIlEE"
+    },
+    {
+     "field_name" : "rhs",
+     "field_offset" : 64,
+     "referenced_type" : "_ZTIKN7android4base10log_detail7StorageIlEE"
+    }
+   ],
+   "linker_set_key" : "_ZTIN7android4base10log_detail14EagerEvaluatorIllEE",
+   "name" : "android::base::log_detail::EagerEvaluator<long, long>",
+   "size" : 16,
+   "source_file" : "system/libbase/include/android-base/logging.h",
+   "template_args" :
+   [
+    "_ZTIl",
+    "_ZTIl"
+   ]
+  },
+  {
    "alignment" : 4,
    "fields" :
    [
@@ -28335,6 +28672,24 @@
    "template_args" :
    [
     "_ZTIi"
+   ]
+  },
+  {
+   "alignment" : 8,
+   "fields" :
+   [
+    {
+     "field_name" : "v",
+     "referenced_type" : "_ZTIl"
+    }
+   ],
+   "linker_set_key" : "_ZTIN7android4base10log_detail7StorageIlEE",
+   "name" : "android::base::log_detail::Storage<long>",
+   "size" : 8,
+   "source_file" : "system/libbase/include/android-base/logging.h",
+   "template_args" :
+   [
+    "_ZTIl"
    ]
   },
   {
@@ -28394,6 +28749,17 @@
    "template_args" :
    [
     "_ZTIi"
+   ]
+  },
+  {
+   "alignment" : 1,
+   "linker_set_key" : "_ZTIN7android4base12LogNullGuardIlEE",
+   "name" : "android::base::LogNullGuard<long>",
+   "size" : 1,
+   "source_file" : "system/libbase/include/android-base/logging.h",
+   "template_args" :
+   [
+    "_ZTIl"
    ]
   },
   {
@@ -29993,6 +30359,23 @@
    "record_kind" : "class",
    "size" : 8,
    "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__locale_dir/time.h"
+  },
+  {
+   "alignment" : 8,
+   "base_specifiers" :
+   [
+    {
+     "referenced_type" : "_ZTINSt3__117__atomic_ref_baseIjEE"
+    }
+   ],
+   "linker_set_key" : "_ZTINSt3__110atomic_refIjEE",
+   "name" : "std::atomic_ref<unsigned int>",
+   "size" : 8,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic_ref.h",
+   "template_args" :
+   [
+    "_ZTIj"
+   ]
   },
   {
    "alignment" : 1,
@@ -31959,6 +32342,18 @@
   },
   {
    "alignment" : 1,
+   "linker_set_key" : "_ZTINSt3__111conditionalILb0EPKvlEE",
+   "name" : "std::conditional<false, const void *, long>",
+   "size" : 1,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/conditional.h",
+   "template_args" :
+   [
+    "_ZTIPKv",
+    "_ZTIl"
+   ]
+  },
+  {
+   "alignment" : 1,
    "linker_set_key" : "_ZTINSt3__111conditionalILb1ENS_10unique_ptrIN7android4base14LogMessageDataENS_14default_deleteIS4_EEEEvEE",
    "name" : "std::conditional<true, std::unique_ptr<android::base::LogMessageData, std::default_delete<android::base::LogMessageData>>, void>",
    "size" : 1,
@@ -32932,6 +33327,23 @@
    "template_args" :
    [
     "_ZTIPKv"
+   ]
+  },
+  {
+   "alignment" : 1,
+   "base_specifiers" :
+   [
+    {
+     "referenced_type" : "_ZTINSt3__117integral_constantIbLb0EEE"
+    }
+   ],
+   "linker_set_key" : "_ZTINSt3__111is_integralIPcEE",
+   "name" : "std::is_integral<char *>",
+   "size" : 1,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__type_traits/is_integral.h",
+   "template_args" :
+   [
+    "_ZTIPc"
    ]
   },
   {
@@ -44915,6 +45327,25 @@
    ]
   },
   {
+   "alignment" : 8,
+   "fields" :
+   [
+    {
+     "access" : "protected",
+     "field_name" : "__ptr_",
+     "referenced_type" : "_ZTIPj"
+    }
+   ],
+   "linker_set_key" : "_ZTINSt3__117__atomic_ref_baseIjEE",
+   "name" : "std::__atomic_ref_base<unsigned int>",
+   "size" : 8,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__atomic/atomic_ref.h",
+   "template_args" :
+   [
+    "_ZTIj"
+   ]
+  },
+  {
    "alignment" : 1,
    "base_specifiers" :
    [
@@ -48162,23 +48593,6 @@
    "base_specifiers" :
    [
     {
-     "referenced_type" : "_ZTINSt3__117integral_constantIbLb0EEE"
-    }
-   ],
-   "linker_set_key" : "_ZTINSt3__118is_error_code_enumINS_6chrono8durationIxNS_5ratioILl1ELl1000000000EEEEEEE",
-   "name" : "std::is_error_code_enum<std::chrono::duration<long long, std::ratio<1, 1000000000>>>",
-   "size" : 1,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__system_error/error_code.h",
-   "template_args" :
-   [
-    "_ZTINSt3__16chrono8durationIxNS_5ratioILl1ELl1000000000EEEEE"
-   ]
-  },
-  {
-   "alignment" : 1,
-   "base_specifiers" :
-   [
-    {
      "referenced_type" : "_ZTINSt3__117integral_constantIbLb1EEE"
     }
    ],
@@ -48267,6 +48681,23 @@
      "referenced_type" : "_ZTINSt3__117integral_constantIbLb0EEE"
     }
    ],
+   "linker_set_key" : "_ZTINSt3__118is_error_code_enumIPcEE",
+   "name" : "std::is_error_code_enum<char *>",
+   "size" : 1,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__system_error/error_code.h",
+   "template_args" :
+   [
+    "_ZTIPc"
+   ]
+  },
+  {
+   "alignment" : 1,
+   "base_specifiers" :
+   [
+    {
+     "referenced_type" : "_ZTINSt3__117integral_constantIbLb0EEE"
+    }
+   ],
    "linker_set_key" : "_ZTINSt3__118is_error_code_enumIiEE",
    "name" : "std::is_error_code_enum<int>",
    "size" : 1,
@@ -48274,6 +48705,23 @@
    "template_args" :
    [
     "_ZTIi"
+   ]
+  },
+  {
+   "alignment" : 1,
+   "base_specifiers" :
+   [
+    {
+     "referenced_type" : "_ZTINSt3__117integral_constantIbLb0EEE"
+    }
+   ],
+   "linker_set_key" : "_ZTINSt3__118is_error_code_enumIlEE",
+   "name" : "std::is_error_code_enum<long>",
+   "size" : 1,
+   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__system_error/error_code.h",
+   "template_args" :
+   [
+    "_ZTIl"
    ]
   },
   {
@@ -51866,23 +52314,6 @@
    "template_args" :
    [
     "_ZTINSt3__16chrono8durationInNS_5ratioILl1ELl1000000000EEEEE"
-   ]
-  },
-  {
-   "alignment" : 1,
-   "base_specifiers" :
-   [
-    {
-     "referenced_type" : "_ZTINSt3__117integral_constantIbLb0EEE"
-    }
-   ],
-   "linker_set_key" : "_ZTINSt3__123is_error_condition_enumINS_6chrono8durationIxNS_5ratioILl1ELl1000000000EEEEEEE",
-   "name" : "std::is_error_condition_enum<std::chrono::duration<long long, std::ratio<1, 1000000000>>>",
-   "size" : 1,
-   "source_file" : "prebuilts/clang/host/linux-x86/clang-r584948b/include/c++/v1/__system_error/error_condition.h",
-   "template_args" :
-   [
-    "_ZTINSt3__16chrono8durationIxNS_5ratioILl1ELl1000000000EEEEE"
    ]
   },
   {
@@ -68964,6 +69395,14 @@
    "linker_set_key" : "_ZTIOi",
    "name" : "int &&",
    "referenced_type" : "_ZTIi",
+   "size" : 8,
+   "source_file" : "system/libbase/include/android-base/logging.h"
+  },
+  {
+   "alignment" : 8,
+   "linker_set_key" : "_ZTIOl",
+   "name" : "long &&",
+   "referenced_type" : "_ZTIl",
    "size" : 8,
    "source_file" : "system/libbase/include/android-base/logging.h"
   },
