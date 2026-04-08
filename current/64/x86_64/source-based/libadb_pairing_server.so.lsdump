@@ -279,7 +279,7 @@
    [
     {
      "enum_field_value" : 0,
-     "name" : "V2"
+     "name" : "kAdbPairingServerFeatureV2"
     }
    ],
    "linker_set_key" : "_ZTI20PairingServerFeature",
@@ -395,7 +395,7 @@
    "parameters" :
    [
     {
-     "referenced_type" : "_ZTIP16PairingServerCtx"
+     "referenced_type" : "_ZTIPK16PairingServerCtx"
     }
    ],
    "return_type" : "_ZTIt",
@@ -550,6 +550,14 @@
   },
   {
    "alignment" : 8,
+   "linker_set_key" : "_ZTIPK16PairingServerCtx",
+   "name" : "const PairingServerCtx *",
+   "referenced_type" : "_ZTIK16PairingServerCtx",
+   "size" : 8,
+   "source_file" : "packages/modules/adb/pairing_connection/include/adb/pairing/pairing_server.h"
+  },
+  {
+   "alignment" : 8,
    "linker_set_key" : "_ZTIPK8PeerInfo",
    "name" : "const PeerInfo *",
    "referenced_type" : "_ZTIK8PeerInfo",
@@ -575,6 +583,15 @@
  ],
  "qualified_types" :
  [
+  {
+   "alignment" : 8,
+   "is_const" : true,
+   "linker_set_key" : "_ZTIK16PairingServerCtx",
+   "name" : "const PairingServerCtx",
+   "referenced_type" : "_ZTI16PairingServerCtx",
+   "size" : 8576,
+   "source_file" : "packages/modules/adb/pairing_connection/include/adb/pairing/pairing_server.h"
+  },
   {
    "alignment" : 1,
    "is_const" : true,
