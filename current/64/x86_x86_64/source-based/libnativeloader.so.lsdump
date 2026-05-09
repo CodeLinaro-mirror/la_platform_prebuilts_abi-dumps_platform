@@ -170,6 +170,12 @@
    "name" : "NativeLoaderFreeErrorMessage"
   },
   {
+   "name" : "NativeLoaderGetGenericTrampoline"
+  },
+  {
+   "name" : "NativeLoaderGetJniTrampoline"
+  },
+  {
    "name" : "OpenNativeLibrary"
   },
   {
@@ -345,6 +351,25 @@
    "name" : "log_id",
    "size" : 4,
    "source_file" : "system/logging/liblog/include/android/log.h",
+   "underlying_type" : "_ZTIj"
+  },
+  {
+   "alignment" : 4,
+   "enum_fields" :
+   [
+    {
+     "enum_field_value" : 1,
+     "name" : "android::kJNICallTypeRegular"
+    },
+    {
+     "enum_field_value" : 2,
+     "name" : "android::kJNICallTypeCriticalNative"
+    }
+   ],
+   "linker_set_key" : "_ZTIN7android11JNICallTypeE",
+   "name" : "android::JNICallType",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h",
    "underlying_type" : "_ZTIj"
   }
  ],
@@ -1065,6 +1090,48 @@
   },
   {
    "alignment" : 4,
+   "linker_set_key" : "_ZTIFPFbiP7siginfoPvEiE",
+   "name" : "bool (*(int))(int, siginfo *, void *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIi"
+    }
+   ],
+   "return_type" : "_ZTIPFbiP7siginfoPvE",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFPKN7android25NativeBridgeRuntimeValuesEPKcE",
+   "name" : "const android::NativeBridgeRuntimeValues *(const char *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPKc"
+    }
+   ],
+   "return_type" : "_ZTIPKN7android25NativeBridgeRuntimeValuesE",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFPKcP7_JNIEnvP10_jmethodIDE",
+   "name" : "const char *(_JNIEnv *, _jmethodID *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIP7_JNIEnv"
+    },
+    {
+     "referenced_type" : "_ZTIP10_jmethodID"
+    }
+   ],
+   "return_type" : "_ZTIPKc",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
    "linker_set_key" : "_ZTIFPKcP7_JNIEnvP8_jstringPhE",
    "name" : "const char *(_JNIEnv *, _jstring *, unsigned char *)",
    "parameters" :
@@ -1084,6 +1151,13 @@
   },
   {
    "alignment" : 4,
+   "linker_set_key" : "_ZTIFPKcvE",
+   "name" : "const char *()",
+   "return_type" : "_ZTIPKc",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
    "linker_set_key" : "_ZTIFPKtP7_JNIEnvP8_jstringPhE",
    "name" : "const unsigned short *(_JNIEnv *, _jstring *, unsigned char *)",
    "parameters" :
@@ -1100,6 +1174,54 @@
    ],
    "return_type" : "_ZTIPKt",
    "source_file" : "libnativehelper/include_jni/jni.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFPN7android25native_bridge_namespace_tEPKcE",
+   "name" : "android::native_bridge_namespace_t *(const char *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPKc"
+    }
+   ],
+   "return_type" : "_ZTIPN7android25native_bridge_namespace_tE",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFPN7android25native_bridge_namespace_tEPKcS3_S3_yS3_S1_E",
+   "name" : "android::native_bridge_namespace_t *(const char *, const char *, const char *, unsigned long long, const char *, android::native_bridge_namespace_t *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIy"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIPN7android25native_bridge_namespace_tE"
+    }
+   ],
+   "return_type" : "_ZTIPN7android25native_bridge_namespace_tE",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFPN7android25native_bridge_namespace_tEvE",
+   "name" : "android::native_bridge_namespace_t *()",
+   "return_type" : "_ZTIPN7android25native_bridge_namespace_tE",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
   },
   {
    "alignment" : 4,
@@ -1268,6 +1390,145 @@
    ],
    "return_type" : "_ZTIPv",
    "source_file" : "libnativehelper/include_jni/jni.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFPvPKciE",
+   "name" : "void *(const char *, int)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIi"
+    }
+   ],
+   "return_type" : "_ZTIPv",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFPvPKciPN7android25native_bridge_namespace_tEE",
+   "name" : "void *(const char *, int, android::native_bridge_namespace_t *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIi"
+    },
+    {
+     "referenced_type" : "_ZTIPN7android25native_bridge_namespace_tE"
+    }
+   ],
+   "return_type" : "_ZTIPv",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFPvPKvPKcE",
+   "name" : "void *(const void *, const char *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPKv"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    }
+   ],
+   "return_type" : "_ZTIPv",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFPvPKvPKcjN7android11JNICallTypeEE",
+   "name" : "void *(const void *, const char *, unsigned int, android::JNICallType)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPKv"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIj"
+    },
+    {
+     "referenced_type" : "_ZTIN7android11JNICallTypeE"
+    }
+   ],
+   "return_type" : "_ZTIPv",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFPvS_PKcS1_E",
+   "name" : "void *(void *, const char *, const char *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPv"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    }
+   ],
+   "return_type" : "_ZTIPv",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFPvS_PKcS1_jE",
+   "name" : "void *(void *, const char *, const char *, unsigned int)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPv"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIj"
+    }
+   ],
+   "return_type" : "_ZTIPv",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFPvS_PKcS1_jN7android11JNICallTypeEE",
+   "name" : "void *(void *, const char *, const char *, unsigned int, android::JNICallType)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPv"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIj"
+    },
+    {
+     "referenced_type" : "_ZTIN7android11JNICallTypeE"
+    }
+   ],
+   "return_type" : "_ZTIPv",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
   },
   {
    "alignment" : 4,
@@ -1523,6 +1784,99 @@
    ],
    "return_type" : "_ZTIa",
    "source_file" : "libnativehelper/include_jni/jni.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFbPKN7android28NativeBridgeRuntimeCallbacksEPKcS4_E",
+   "name" : "bool (const android::NativeBridgeRuntimeCallbacks *, const char *, const char *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPKN7android28NativeBridgeRuntimeCallbacksE"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    }
+   ],
+   "return_type" : "_ZTIb",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFbPKcE",
+   "name" : "bool (const char *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPKc"
+    }
+   ],
+   "return_type" : "_ZTIb",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFbPKcS0_E",
+   "name" : "bool (const char *, const char *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    }
+   ],
+   "return_type" : "_ZTIb",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFbPKvE",
+   "name" : "bool (const void *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPKv"
+    }
+   ],
+   "return_type" : "_ZTIb",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFbPN7android25native_bridge_namespace_tES1_PKcE",
+   "name" : "bool (android::native_bridge_namespace_t *, android::native_bridge_namespace_t *, const char *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPN7android25native_bridge_namespace_tE"
+    },
+    {
+     "referenced_type" : "_ZTIPN7android25native_bridge_namespace_tE"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    }
+   ],
+   "return_type" : "_ZTIb",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFbjE",
+   "name" : "bool (unsigned int)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIj"
+    }
+   ],
+   "return_type" : "_ZTIb",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
   },
   {
    "alignment" : 4,
@@ -2754,6 +3108,57 @@
    ],
    "return_type" : "_ZTIi",
    "source_file" : "libnativehelper/include_jni/jni.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFiPvE",
+   "name" : "int (void *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPv"
+    }
+   ],
+   "return_type" : "_ZTIi",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFjP7_JNIEnvP7_jclassE",
+   "name" : "unsigned int (_JNIEnv *, _jclass *)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIP7_JNIEnv"
+    },
+    {
+     "referenced_type" : "_ZTIP7_jclass"
+    }
+   ],
+   "return_type" : "_ZTIj",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIFjP7_JNIEnvP7_jclassP15JNINativeMethodjE",
+   "name" : "unsigned int (_JNIEnv *, _jclass *, JNINativeMethod *, unsigned int)",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIP7_JNIEnv"
+    },
+    {
+     "referenced_type" : "_ZTIP7_jclass"
+    },
+    {
+     "referenced_type" : "_ZTIP15JNINativeMethod"
+    },
+    {
+     "referenced_type" : "_ZTIj"
+    }
+   ],
+   "return_type" : "_ZTIj",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
   },
   {
    "alignment" : 4,
@@ -4576,6 +4981,13 @@
   },
   {
    "alignment" : 4,
+   "linker_set_key" : "_ZTIFvvE",
+   "name" : "void ()",
+   "return_type" : "_ZTIv",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
    "linker_set_key" : "_ZTIFxP7_JNIEnvP7_jclassP10_jmethodIDPK6jvalueE",
    "name" : "long long (_JNIEnv *, _jclass *, _jmethodID *, const jvalue *)",
    "parameters" :
@@ -4923,6 +5335,54 @@
    "source_file" : "art/libnativeloader/include/nativeloader/native_loader.h"
   },
   {
+   "function_name" : "android::NativeLoaderGetGenericTrampoline",
+   "linker_set_key" : "NativeLoaderGetGenericTrampoline",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPN7android21NativeLoaderNamespaceE"
+    },
+    {
+     "referenced_type" : "_ZTIPv"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    }
+   ],
+   "return_type" : "_ZTIPv",
+   "source_file" : "art/libnativeloader/include/nativeloader/native_loader.h"
+  },
+  {
+   "function_name" : "android::NativeLoaderGetJniTrampoline",
+   "linker_set_key" : "NativeLoaderGetJniTrampoline",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIPN7android21NativeLoaderNamespaceE"
+    },
+    {
+     "referenced_type" : "_ZTIPv"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIPKc"
+    },
+    {
+     "referenced_type" : "_ZTIj"
+    },
+    {
+     "referenced_type" : "_ZTIN7android11JNICallTypeE"
+    }
+   ],
+   "return_type" : "_ZTIPv",
+   "source_file" : "art/libnativeloader/include/nativeloader/native_loader.h"
+  },
+  {
    "function_name" : "android::OpenNativeLibrary",
    "linker_set_key" : "OpenNativeLibrary",
    "parameters" :
@@ -5094,6 +5554,14 @@
    "referenced_type" : "_ZTI14_jbooleanArray",
    "size" : 4,
    "source_file" : "libnativehelper/include_jni/jni.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIP15JNINativeMethod",
+   "name" : "JNINativeMethod *",
+   "referenced_type" : "_ZTI15JNINativeMethod",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
   },
   {
    "alignment" : 4,
@@ -5473,6 +5941,30 @@
   },
   {
    "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPFbiP7siginfoPvEiE",
+   "name" : "bool (*(*)(int))(int, siginfo *, void *)",
+   "referenced_type" : "_ZTIFPFbiP7siginfoPvEiE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPKN7android25NativeBridgeRuntimeValuesEPKcE",
+   "name" : "const android::NativeBridgeRuntimeValues *(*)(const char *)",
+   "referenced_type" : "_ZTIFPKN7android25NativeBridgeRuntimeValuesEPKcE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPKcP7_JNIEnvP10_jmethodIDE",
+   "name" : "const char *(*)(_JNIEnv *, _jmethodID *)",
+   "referenced_type" : "_ZTIFPKcP7_JNIEnvP10_jmethodIDE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
    "linker_set_key" : "_ZTIPFPKcP7_JNIEnvP8_jstringPhE",
    "name" : "const char *(*)(_JNIEnv *, _jstring *, unsigned char *)",
    "referenced_type" : "_ZTIFPKcP7_JNIEnvP8_jstringPhE",
@@ -5481,11 +5973,43 @@
   },
   {
    "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPKcvE",
+   "name" : "const char *(*)()",
+   "referenced_type" : "_ZTIFPKcvE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
    "linker_set_key" : "_ZTIPFPKtP7_JNIEnvP8_jstringPhE",
    "name" : "const unsigned short *(*)(_JNIEnv *, _jstring *, unsigned char *)",
    "referenced_type" : "_ZTIFPKtP7_JNIEnvP8_jstringPhE",
    "size" : 4,
    "source_file" : "libnativehelper/include_jni/jni.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPN7android25native_bridge_namespace_tEPKcE",
+   "name" : "android::native_bridge_namespace_t *(*)(const char *)",
+   "referenced_type" : "_ZTIFPN7android25native_bridge_namespace_tEPKcE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPN7android25native_bridge_namespace_tEPKcS3_S3_yS3_S1_E",
+   "name" : "android::native_bridge_namespace_t *(*)(const char *, const char *, const char *, unsigned long long, const char *, android::native_bridge_namespace_t *)",
+   "referenced_type" : "_ZTIFPN7android25native_bridge_namespace_tEPKcS3_S3_yS3_S1_E",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPN7android25native_bridge_namespace_tEvE",
+   "name" : "android::native_bridge_namespace_t *(*)()",
+   "referenced_type" : "_ZTIFPN7android25native_bridge_namespace_tEvE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
   },
   {
    "alignment" : 4,
@@ -5558,6 +6082,62 @@
    "referenced_type" : "_ZTIFPvP7_JNIEnvP8_jobjectE",
    "size" : 4,
    "source_file" : "libnativehelper/include_jni/jni.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPvPKciE",
+   "name" : "void *(*)(const char *, int)",
+   "referenced_type" : "_ZTIFPvPKciE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPvPKciPN7android25native_bridge_namespace_tEE",
+   "name" : "void *(*)(const char *, int, android::native_bridge_namespace_t *)",
+   "referenced_type" : "_ZTIFPvPKciPN7android25native_bridge_namespace_tEE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPvPKvPKcE",
+   "name" : "void *(*)(const void *, const char *)",
+   "referenced_type" : "_ZTIFPvPKvPKcE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPvPKvPKcjN7android11JNICallTypeEE",
+   "name" : "void *(*)(const void *, const char *, unsigned int, android::JNICallType)",
+   "referenced_type" : "_ZTIFPvPKvPKcjN7android11JNICallTypeEE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPvS_PKcS1_E",
+   "name" : "void *(*)(void *, const char *, const char *)",
+   "referenced_type" : "_ZTIFPvS_PKcS1_E",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPvS_PKcS1_jE",
+   "name" : "void *(*)(void *, const char *, const char *, unsigned int)",
+   "referenced_type" : "_ZTIFPvS_PKcS1_jE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFPvS_PKcS1_jN7android11JNICallTypeEE",
+   "name" : "void *(*)(void *, const char *, const char *, unsigned int, android::JNICallType)",
+   "referenced_type" : "_ZTIFPvS_PKcS1_jN7android11JNICallTypeEE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
   },
   {
    "alignment" : 4,
@@ -5654,6 +6234,54 @@
    "referenced_type" : "_ZTIFaP7_JNIEnvP8_jobjectP9_jfieldIDE",
    "size" : 4,
    "source_file" : "libnativehelper/include_jni/jni.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFbPKN7android28NativeBridgeRuntimeCallbacksEPKcS4_E",
+   "name" : "bool (*)(const android::NativeBridgeRuntimeCallbacks *, const char *, const char *)",
+   "referenced_type" : "_ZTIFbPKN7android28NativeBridgeRuntimeCallbacksEPKcS4_E",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFbPKcE",
+   "name" : "bool (*)(const char *)",
+   "referenced_type" : "_ZTIFbPKcE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFbPKcS0_E",
+   "name" : "bool (*)(const char *, const char *)",
+   "referenced_type" : "_ZTIFbPKcS0_E",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFbPKvE",
+   "name" : "bool (*)(const void *)",
+   "referenced_type" : "_ZTIFbPKvE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFbPN7android25native_bridge_namespace_tES1_PKcE",
+   "name" : "bool (*)(android::native_bridge_namespace_t *, android::native_bridge_namespace_t *, const char *)",
+   "referenced_type" : "_ZTIFbPN7android25native_bridge_namespace_tES1_PKcE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFbjE",
+   "name" : "bool (*)(unsigned int)",
+   "referenced_type" : "_ZTIFbjE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
   },
   {
    "alignment" : 4,
@@ -6142,6 +6770,30 @@
    "referenced_type" : "_ZTIFiP7_JavaVMPPviE",
    "size" : 4,
    "source_file" : "libnativehelper/include_jni/jni.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFiPvE",
+   "name" : "int (*)(void *)",
+   "referenced_type" : "_ZTIFiPvE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFjP7_JNIEnvP7_jclassE",
+   "name" : "unsigned int (*)(_JNIEnv *, _jclass *)",
+   "referenced_type" : "_ZTIFjP7_JNIEnvP7_jclassE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPFjP7_JNIEnvP7_jclassP15JNINativeMethodjE",
+   "name" : "unsigned int (*)(_JNIEnv *, _jclass *, JNINativeMethod *, unsigned int)",
+   "referenced_type" : "_ZTIFjP7_JNIEnvP7_jclassP15JNINativeMethodjE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
   },
   {
    "alignment" : 4,
@@ -6801,6 +7453,14 @@
   },
   {
    "alignment" : 4,
+   "linker_set_key" : "_ZTIPFvvE",
+   "name" : "void (*)()",
+   "referenced_type" : "_ZTIFvvE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
    "linker_set_key" : "_ZTIPFxP7_JNIEnvP7_jclassP10_jmethodIDPK6jvalueE",
    "name" : "long long (*)(_JNIEnv *, _jclass *, _jmethodID *, const jvalue *)",
    "referenced_type" : "_ZTIFxP7_JNIEnvP7_jclassP10_jmethodIDPK6jvalueE",
@@ -6945,6 +7605,14 @@
   },
   {
    "alignment" : 4,
+   "linker_set_key" : "_ZTIPKN7android28NativeBridgeRuntimeCallbacksE",
+   "name" : "const android::NativeBridgeRuntimeCallbacks *",
+   "referenced_type" : "_ZTIKN7android28NativeBridgeRuntimeCallbacksE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
    "linker_set_key" : "_ZTIPKa",
    "name" : "const signed char *",
    "referenced_type" : "_ZTIKa",
@@ -7009,6 +7677,14 @@
   },
   {
    "alignment" : 4,
+   "linker_set_key" : "_ZTIPKv",
+   "name" : "const void *",
+   "referenced_type" : "_ZTIKv",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
    "linker_set_key" : "_ZTIPKx",
    "name" : "const long long *",
    "referenced_type" : "_ZTIKx",
@@ -7022,6 +7698,14 @@
    "referenced_type" : "_ZTIN7android21NativeLoaderNamespaceE",
    "size" : 4,
    "source_file" : "art/libnativeloader/include/nativeloader/native_loader.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPN7android25native_bridge_namespace_tE",
+   "name" : "android::native_bridge_namespace_t *",
+   "referenced_type" : "_ZTIN7android25native_bridge_namespace_tE",
+   "size" : 4,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
   },
   {
    "alignment" : 4,
@@ -7210,6 +7894,15 @@
    "source_file" : "art/libnativeloader/include/nativeloader/native_loader.h"
   },
   {
+   "alignment" : 4,
+   "is_const" : true,
+   "linker_set_key" : "_ZTIKN7android28NativeBridgeRuntimeCallbacksE",
+   "name" : "const android::NativeBridgeRuntimeCallbacks",
+   "referenced_type" : "_ZTIN7android28NativeBridgeRuntimeCallbacksE",
+   "size" : 12,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
    "alignment" : 1,
    "is_const" : true,
    "linker_set_key" : "_ZTIKa",
@@ -7289,6 +7982,13 @@
    "referenced_type" : "_ZTIt",
    "size" : 2,
    "source_file" : "libnativehelper/include_jni/jni.h"
+  },
+  {
+   "is_const" : true,
+   "linker_set_key" : "_ZTIKv",
+   "name" : "const void",
+   "referenced_type" : "_ZTIv",
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
   },
   {
    "alignment" : 4,
@@ -8948,6 +9648,154 @@
    "name" : "log_time",
    "size" : 8,
    "source_file" : "system/logging/liblog/include/log/log_time.h"
+  },
+  {
+   "alignment" : 4,
+   "fields" :
+   [
+    {
+     "field_name" : "version",
+     "referenced_type" : "_ZTIj"
+    },
+    {
+     "field_name" : "initialize",
+     "field_offset" : 32,
+     "referenced_type" : "_ZTIPFbPKN7android28NativeBridgeRuntimeCallbacksEPKcS4_E"
+    },
+    {
+     "field_name" : "loadLibrary",
+     "field_offset" : 64,
+     "referenced_type" : "_ZTIPFPvPKciE"
+    },
+    {
+     "field_name" : "getTrampoline",
+     "field_offset" : 96,
+     "referenced_type" : "_ZTIPFPvS_PKcS1_jE"
+    },
+    {
+     "field_name" : "isSupported",
+     "field_offset" : 128,
+     "referenced_type" : "_ZTIPFbPKcE"
+    },
+    {
+     "field_name" : "getAppEnv",
+     "field_offset" : 160,
+     "referenced_type" : "_ZTIPFPKN7android25NativeBridgeRuntimeValuesEPKcE"
+    },
+    {
+     "field_name" : "isCompatibleWith",
+     "field_offset" : 192,
+     "referenced_type" : "_ZTIPFbjE"
+    },
+    {
+     "field_name" : "getSignalHandler",
+     "field_offset" : 224,
+     "referenced_type" : "_ZTIPFPFbiP7siginfoPvEiE"
+    },
+    {
+     "field_name" : "unloadLibrary",
+     "field_offset" : 256,
+     "referenced_type" : "_ZTIPFiPvE"
+    },
+    {
+     "field_name" : "getError",
+     "field_offset" : 288,
+     "referenced_type" : "_ZTIPFPKcvE"
+    },
+    {
+     "field_name" : "isPathSupported",
+     "field_offset" : 320,
+     "referenced_type" : "_ZTIPFbPKcE"
+    },
+    {
+     "field_name" : "unused_initAnonymousNamespace",
+     "field_offset" : 352,
+     "referenced_type" : "_ZTIPFbPKcS0_E"
+    },
+    {
+     "field_name" : "createNamespace",
+     "field_offset" : 384,
+     "referenced_type" : "_ZTIPFPN7android25native_bridge_namespace_tEPKcS3_S3_yS3_S1_E"
+    },
+    {
+     "field_name" : "linkNamespaces",
+     "field_offset" : 416,
+     "referenced_type" : "_ZTIPFbPN7android25native_bridge_namespace_tES1_PKcE"
+    },
+    {
+     "field_name" : "loadLibraryExt",
+     "field_offset" : 448,
+     "referenced_type" : "_ZTIPFPvPKciPN7android25native_bridge_namespace_tEE"
+    },
+    {
+     "field_name" : "getVendorNamespace",
+     "field_offset" : 480,
+     "referenced_type" : "_ZTIPFPN7android25native_bridge_namespace_tEvE"
+    },
+    {
+     "field_name" : "getExportedNamespace",
+     "field_offset" : 512,
+     "referenced_type" : "_ZTIPFPN7android25native_bridge_namespace_tEPKcE"
+    },
+    {
+     "field_name" : "preZygoteFork",
+     "field_offset" : 544,
+     "referenced_type" : "_ZTIPFvvE"
+    },
+    {
+     "field_name" : "getTrampolineWithJNICallType",
+     "field_offset" : 576,
+     "referenced_type" : "_ZTIPFPvS_PKcS1_jN7android11JNICallTypeEE"
+    },
+    {
+     "field_name" : "getTrampolineForFunctionPointer",
+     "field_offset" : 608,
+     "referenced_type" : "_ZTIPFPvPKvPKcjN7android11JNICallTypeEE"
+    },
+    {
+     "field_name" : "isNativeBridgeFunctionPointer",
+     "field_offset" : 640,
+     "referenced_type" : "_ZTIPFbPKvE"
+    },
+    {
+     "field_name" : "getTrampolineGeneric",
+     "field_offset" : 672,
+     "referenced_type" : "_ZTIPFPvS_PKcS1_E"
+    },
+    {
+     "field_name" : "getTrampolineGenericForFunctionPointer",
+     "field_offset" : 704,
+     "referenced_type" : "_ZTIPFPvPKvPKcE"
+    }
+   ],
+   "linker_set_key" : "_ZTIN7android21NativeBridgeCallbacksE",
+   "name" : "android::NativeBridgeCallbacks",
+   "size" : 92,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
+  },
+  {
+   "alignment" : 4,
+   "fields" :
+   [
+    {
+     "field_name" : "getMethodShorty",
+     "referenced_type" : "_ZTIPFPKcP7_JNIEnvP10_jmethodIDE"
+    },
+    {
+     "field_name" : "getNativeMethodCount",
+     "field_offset" : 32,
+     "referenced_type" : "_ZTIPFjP7_JNIEnvP7_jclassE"
+    },
+    {
+     "field_name" : "getNativeMethods",
+     "field_offset" : 64,
+     "referenced_type" : "_ZTIPFjP7_JNIEnvP7_jclassP15JNINativeMethodjE"
+    }
+   ],
+   "linker_set_key" : "_ZTIN7android28NativeBridgeRuntimeCallbacksE",
+   "name" : "android::NativeBridgeRuntimeCallbacks",
+   "size" : 12,
+   "source_file" : "art/libnativebridge/include/nativebridge/native_bridge.h"
   }
  ],
  "rvalue_reference_types" : []
