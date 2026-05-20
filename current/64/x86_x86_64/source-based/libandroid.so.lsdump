@@ -148,6 +148,18 @@
   },
   {
    "alignment" : 4,
+   "linker_set_key" : "_ZTId",
+   "name" : "double",
+   "size" : 8
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIe",
+   "name" : "long double",
+   "size" : 8
+  },
+  {
+   "alignment" : 4,
    "linker_set_key" : "_ZTIf",
    "name" : "float",
    "size" : 4
@@ -180,6 +192,14 @@
    "is_integral" : true,
    "linker_set_key" : "_ZTIl",
    "name" : "long",
+   "size" : 4
+  },
+  {
+   "alignment" : 4,
+   "is_integral" : true,
+   "is_unsigned" : true,
+   "linker_set_key" : "_ZTIm",
+   "name" : "unsigned long",
    "size" : 4
   },
   {
@@ -811,6 +831,18 @@
   },
   {
    "name" : "ALooper_wake"
+  },
+  {
+   "name" : "AMemoryBudgetManager_getPackageCurrentUsageBytes"
+  },
+  {
+   "name" : "AMemoryBudgetManager_getPackageMemoryEventsFd"
+  },
+  {
+   "name" : "AMemoryBudgetManager_getProcessCurrentUsageBytes"
+  },
+  {
+   "name" : "AMemoryBudgetManager_getProcessMemoryEventsFd"
   },
   {
    "name" : "AMotionEvent_fromJava"
@@ -3286,6 +3318,18 @@
     {
      "enum_field_value" : 338,
      "name" : "AKEYCODE_ACCESSIBILITY"
+    },
+    {
+     "enum_field_value" : 339,
+     "name" : "AKEYCODE_CONTEXTUAL_SEARCH"
+    },
+    {
+     "enum_field_value" : 340,
+     "name" : "AKEYCODE_CONTEXTUAL_INSERT"
+    },
+    {
+     "enum_field_value" : 341,
+     "name" : "AKEYCODE_CONTEXTUAL_QUERY"
     }
    ],
    "linker_set_key" : "_ZTI11$AKEYCODE_0",
@@ -7133,6 +7177,69 @@
    ],
    "linker_set_key" : "_ZTIN7android10MotionFlagE",
    "name" : "android::MotionFlag",
+   "size" : 4,
+   "source_file" : "frameworks/native/include/input/Input.h",
+   "underlying_type" : "_ZTIj"
+  },
+  {
+   "alignment" : 4,
+   "enum_fields" :
+   [
+    {
+     "enum_field_value" : 1,
+     "name" : "android::PolicyFlag::WAKE"
+    },
+    {
+     "enum_field_value" : 2,
+     "name" : "android::PolicyFlag::VIRTUAL"
+    },
+    {
+     "enum_field_value" : 4,
+     "name" : "android::PolicyFlag::FUNCTION"
+    },
+    {
+     "enum_field_value" : 8,
+     "name" : "android::PolicyFlag::GESTURE"
+    },
+    {
+     "enum_field_value" : 16,
+     "name" : "android::PolicyFlag::FALLBACK_USAGE_MAPPING"
+    },
+    {
+     "enum_field_value" : 131072,
+     "name" : "android::PolicyFlag::INJECTED_FROM_ACCESSIBILITY"
+    },
+    {
+     "enum_field_value" : 524288,
+     "name" : "android::PolicyFlag::INJECTED_FROM_ACCESSIBILITY_TOOL"
+    },
+    {
+     "enum_field_value" : 16777216,
+     "name" : "android::PolicyFlag::INJECTED"
+    },
+    {
+     "enum_field_value" : 33554432,
+     "name" : "android::PolicyFlag::TRUSTED"
+    },
+    {
+     "enum_field_value" : 67108864,
+     "name" : "android::PolicyFlag::FILTERED"
+    },
+    {
+     "enum_field_value" : 134217728,
+     "name" : "android::PolicyFlag::DISABLE_KEY_REPEAT"
+    },
+    {
+     "enum_field_value" : 536870912,
+     "name" : "android::PolicyFlag::INTERACTIVE"
+    },
+    {
+     "enum_field_value" : 1073741824,
+     "name" : "android::PolicyFlag::PASS_TO_USER"
+    }
+   ],
+   "linker_set_key" : "_ZTIN7android10PolicyFlagE",
+   "name" : "android::PolicyFlag",
    "size" : 4,
    "source_file" : "frameworks/native/include/input/Input.h",
    "underlying_type" : "_ZTIj"
@@ -11961,6 +12068,54 @@
    "availability_attrs" :
    [
     {
+     "introduced_major" : 38
+    }
+   ],
+   "function_name" : "AMemoryBudgetManager_getPackageCurrentUsageBytes",
+   "linker_set_key" : "AMemoryBudgetManager_getPackageCurrentUsageBytes",
+   "return_type" : "_ZTIx",
+   "source_file" : "frameworks/native/include/android/memory_budget_manager.h"
+  },
+  {
+   "availability_attrs" :
+   [
+    {
+     "introduced_major" : 38
+    }
+   ],
+   "function_name" : "AMemoryBudgetManager_getPackageMemoryEventsFd",
+   "linker_set_key" : "AMemoryBudgetManager_getPackageMemoryEventsFd",
+   "return_type" : "_ZTIi",
+   "source_file" : "frameworks/native/include/android/memory_budget_manager.h"
+  },
+  {
+   "availability_attrs" :
+   [
+    {
+     "introduced_major" : 38
+    }
+   ],
+   "function_name" : "AMemoryBudgetManager_getProcessCurrentUsageBytes",
+   "linker_set_key" : "AMemoryBudgetManager_getProcessCurrentUsageBytes",
+   "return_type" : "_ZTIx",
+   "source_file" : "frameworks/native/include/android/memory_budget_manager.h"
+  },
+  {
+   "availability_attrs" :
+   [
+    {
+     "introduced_major" : 38
+    }
+   ],
+   "function_name" : "AMemoryBudgetManager_getProcessMemoryEventsFd",
+   "linker_set_key" : "AMemoryBudgetManager_getProcessMemoryEventsFd",
+   "return_type" : "_ZTIi",
+   "source_file" : "frameworks/native/include/android/memory_budget_manager.h"
+  },
+  {
+   "availability_attrs" :
+   [
+    {
      "introduced_major" : 31
     }
    ],
@@ -14181,12 +14336,6 @@
    "source_file" : "frameworks/native/include/android/sensor.h"
   },
   {
-   "availability_attrs" :
-   [
-    {
-     "introduced_major" : 21
-    }
-   ],
    "function_name" : "ASensorManager_getDefaultSensorEx",
    "linker_set_key" : "ASensorManager_getDefaultSensorEx",
    "parameters" :
@@ -14271,12 +14420,6 @@
    "source_file" : "frameworks/native/include/android/sensor.h"
   },
   {
-   "availability_attrs" :
-   [
-    {
-     "introduced_major" : 21
-    }
-   ],
    "function_name" : "ASensor_getFifoMaxEventCount",
    "linker_set_key" : "ASensor_getFifoMaxEventCount",
    "parameters" :
@@ -14289,12 +14432,6 @@
    "source_file" : "frameworks/native/include/android/sensor.h"
   },
   {
-   "availability_attrs" :
-   [
-    {
-     "introduced_major" : 21
-    }
-   ],
    "function_name" : "ASensor_getFifoReservedEventCount",
    "linker_set_key" : "ASensor_getFifoReservedEventCount",
    "parameters" :
@@ -14367,12 +14504,6 @@
    "source_file" : "frameworks/native/include/android/sensor.h"
   },
   {
-   "availability_attrs" :
-   [
-    {
-     "introduced_major" : 21
-    }
-   ],
    "function_name" : "ASensor_getReportingMode",
    "linker_set_key" : "ASensor_getReportingMode",
    "parameters" :
@@ -14397,12 +14528,6 @@
    "source_file" : "frameworks/native/include/android/sensor.h"
   },
   {
-   "availability_attrs" :
-   [
-    {
-     "introduced_major" : 21
-    }
-   ],
    "function_name" : "ASensor_getStringType",
    "linker_set_key" : "ASensor_getStringType",
    "parameters" :
@@ -14460,12 +14585,6 @@
    "source_file" : "frameworks/native/include/android/sensor.h"
   },
   {
-   "availability_attrs" :
-   [
-    {
-     "introduced_major" : 21
-    }
-   ],
    "function_name" : "ASensor_isWakeUpSensor",
    "linker_set_key" : "ASensor_isWakeUpSensor",
    "parameters" :
@@ -17012,6 +17131,14 @@
   },
   {
    "alignment" : 4,
+   "linker_set_key" : "_ZTIRKN7android2ui16LogicalDisplayIdE",
+   "name" : "const android::ui::LogicalDisplayId &",
+   "referenced_type" : "_ZTIKN7android2ui16LogicalDisplayIdE",
+   "size" : 4,
+   "source_file" : "frameworks/native/include/ftl/details/mixins.h"
+  },
+  {
+   "alignment" : 4,
    "linker_set_key" : "_ZTIRKN7android2ui9TransformE",
    "name" : "const android::ui::Transform &",
    "referenced_type" : "_ZTIKN7android2ui9TransformE",
@@ -18405,6 +18532,14 @@
   },
   {
    "alignment" : 4,
+   "linker_set_key" : "_ZTIPKN7android25InputConsumerNoResamplingE",
+   "name" : "const android::InputConsumerNoResampling *",
+   "referenced_type" : "_ZTIKN7android25InputConsumerNoResamplingE",
+   "size" : 4,
+   "source_file" : "frameworks/native/include/input/InputConsumerNoResampling.h"
+  },
+  {
+   "alignment" : 4,
    "linker_set_key" : "_ZTIPKN7android3ftl13ConstructibleINS_15LegacyResampler10PointerMap9PointerIdEiEE",
    "name" : "const android::ftl::Constructible<android::LegacyResampler::PointerMap::PointerId, int> *",
    "referenced_type" : "_ZTIKN7android3ftl13ConstructibleINS_15LegacyResampler10PointerMap9PointerIdEiEE",
@@ -18442,6 +18577,22 @@
    "referenced_type" : "_ZTIKN7android3ftl5FlagsINS_10MotionFlagEEE",
    "size" : 4,
    "source_file" : "frameworks/native/include/ftl/flags.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPKN7android3ftl7details5MixinINS_2ui16LogicalDisplayIdENS0_9EquatableEEE",
+   "name" : "const android::ftl::details::Mixin<android::ui::LogicalDisplayId, android::ftl::Equatable> *",
+   "referenced_type" : "_ZTIKN7android3ftl7details5MixinINS_2ui16LogicalDisplayIdENS0_9EquatableEEE",
+   "size" : 4,
+   "source_file" : "frameworks/native/include/ftl/details/mixins.h"
+  },
+  {
+   "alignment" : 4,
+   "linker_set_key" : "_ZTIPKN7android3ftl9EquatableINS_2ui16LogicalDisplayIdEEE",
+   "name" : "const android::ftl::Equatable<android::ui::LogicalDisplayId> *",
+   "referenced_type" : "_ZTIKN7android3ftl9EquatableINS_2ui16LogicalDisplayIdEEE",
+   "size" : 4,
+   "source_file" : "frameworks/native/include/ftl/mixins.h"
   },
   {
    "alignment" : 4,
@@ -19326,7 +19477,7 @@
    "linker_set_key" : "_ZTIKN7android12InputMessage4Body4DragE",
    "name" : "const android::InputMessage::Body::Drag",
    "referenced_type" : "_ZTIN7android12InputMessage4Body4DragE",
-   "size" : 16,
+   "size" : 24,
    "source_file" : "frameworks/native/include/input/InputTransport.h"
   },
   {
@@ -19407,7 +19558,7 @@
    "linker_set_key" : "_ZTIKN7android14InputPublisherE",
    "name" : "const android::InputPublisher",
    "referenced_type" : "_ZTIN7android14InputPublisherE",
-   "size" : 12,
+   "size" : 8,
    "source_file" : "frameworks/native/include/input/InputTransport.h"
   },
   {
@@ -19481,6 +19632,24 @@
    "source_file" : "frameworks/native/include/input/Input.h"
   },
   {
+   "alignment" : 8,
+   "is_const" : true,
+   "linker_set_key" : "_ZTIKN7android25InputConsumerNoResamplingE",
+   "name" : "const android::InputConsumerNoResampling",
+   "referenced_type" : "_ZTIN7android25InputConsumerNoResamplingE",
+   "size" : 160,
+   "source_file" : "frameworks/native/include/input/InputConsumerNoResampling.h"
+  },
+  {
+   "alignment" : 4,
+   "is_const" : true,
+   "linker_set_key" : "_ZTIKN7android2ui16LogicalDisplayIdE",
+   "name" : "const android::ui::LogicalDisplayId",
+   "referenced_type" : "_ZTIN7android2ui16LogicalDisplayIdE",
+   "size" : 4,
+   "source_file" : "frameworks/native/include/ftl/details/mixins.h"
+  },
+  {
    "alignment" : 4,
    "is_const" : true,
    "linker_set_key" : "_ZTIKN7android2ui9TransformE",
@@ -19537,6 +19706,15 @@
   {
    "alignment" : 1,
    "is_const" : true,
+   "linker_set_key" : "_ZTIKN7android3ftl7details5MixinINS_2ui16LogicalDisplayIdENS0_9EquatableEEE",
+   "name" : "const android::ftl::details::Mixin<android::ui::LogicalDisplayId, android::ftl::Equatable>",
+   "referenced_type" : "_ZTIN7android3ftl7details5MixinINS_2ui16LogicalDisplayIdENS0_9EquatableEEE",
+   "size" : 1,
+   "source_file" : "frameworks/native/include/ftl/details/mixins.h"
+  },
+  {
+   "alignment" : 1,
+   "is_const" : true,
    "linker_set_key" : "_ZTIKN7android3ftl7details7MatcherIJZNS_11asDisplayIdENSt3__17variantIJNS_17PhysicalDisplayIdENS_19GpuVirtualDisplayIdENS_19HalVirtualDisplayIdEEEEEUlT_E_EEE",
    "name" : "const android::ftl::details::Matcher<(lambda)>",
    "referenced_type" : "_ZTIN7android3ftl7details7MatcherIJZNS_11asDisplayIdENSt3__17variantIJNS_17PhysicalDisplayIdENS_19GpuVirtualDisplayIdENS_19HalVirtualDisplayIdEEEEEUlT_E_EEE",
@@ -19553,6 +19731,15 @@
    "source_file" : "frameworks/native/include/ftl/details/match.h"
   },
   {
+   "alignment" : 1,
+   "is_const" : true,
+   "linker_set_key" : "_ZTIKN7android3ftl9EquatableINS_2ui16LogicalDisplayIdEEE",
+   "name" : "const android::ftl::Equatable<android::ui::LogicalDisplayId>",
+   "referenced_type" : "_ZTIN7android3ftl9EquatableINS_2ui16LogicalDisplayIdEEE",
+   "size" : 1,
+   "source_file" : "frameworks/native/include/ftl/mixins.h"
+  },
+  {
    "alignment" : 4,
    "is_const" : true,
    "linker_set_key" : "_ZTIKN7android8KeyEventE",
@@ -19567,7 +19754,7 @@
    "linker_set_key" : "_ZTIKN7android9DragEventE",
    "name" : "const android::DragEvent",
    "referenced_type" : "_ZTIN7android9DragEventE",
-   "size" : 64,
+   "size" : 68,
    "source_file" : "frameworks/native/include/input/Input.h"
   },
   {
@@ -20950,11 +21137,16 @@
      "field_name" : "dequeueBufferDurationNanos",
      "field_offset" : 448,
      "referenced_type" : "_ZTIx"
+    },
+    {
+     "field_name" : "animationTime",
+     "field_offset" : 512,
+     "referenced_type" : "_ZTIx"
     }
    ],
    "linker_set_key" : "_ZTI30ANativeWindowFrameTimelineInfo",
    "name" : "ANativeWindowFrameTimelineInfo",
-   "size" : 64,
+   "size" : 72,
    "source_file" : "frameworks/native/libs/nativewindow/include/system/window.h"
   },
   {
@@ -22125,11 +22317,21 @@
      "field_name" : "empty",
      "field_offset" : 104,
      "referenced_type" : "_ZTIA3_h"
+    },
+    {
+     "field_name" : "source",
+     "field_offset" : 128,
+     "referenced_type" : "_ZTIj"
+    },
+    {
+     "field_name" : "metaState",
+     "field_offset" : 160,
+     "referenced_type" : "_ZTIi"
     }
    ],
    "linker_set_key" : "_ZTIN7android12InputMessage4Body4DragE",
    "name" : "android::InputMessage::Body::Drag",
-   "size" : 16,
+   "size" : 24,
    "source_file" : "frameworks/native/include/input/InputTransport.h"
   },
   {
@@ -22673,19 +22875,19 @@
     {
      "access" : "private",
      "field_name" : "mChannel",
-     "referenced_type" : "_ZTINSt3__110shared_ptrIN7android12InputChannelEEE"
+     "referenced_type" : "_ZTINSt3__110unique_ptrIN7android12InputChannelENS_14default_deleteIS2_EEEE"
     },
     {
      "access" : "private",
      "field_name" : "mInputVerifier",
-     "field_offset" : 64,
+     "field_offset" : 32,
      "referenced_type" : "_ZTIN7android13InputVerifierE"
     }
    ],
    "linker_set_key" : "_ZTIN7android14InputPublisherE",
    "name" : "android::InputPublisher",
    "record_kind" : "class",
-   "size" : 12,
+   "size" : 8,
    "source_file" : "frameworks/native/include/input/InputTransport.h"
   },
   {
@@ -23382,6 +23584,140 @@
    ]
   },
   {
+   "alignment" : 4,
+   "fields" :
+   [
+    {
+     "field_name" : "inputEventId",
+     "referenced_type" : "_ZTIi"
+    },
+    {
+     "field_name" : "gpuCompletedTime",
+     "field_offset" : 32,
+     "referenced_type" : "_ZTIx"
+    },
+    {
+     "field_name" : "presentTime",
+     "field_offset" : 96,
+     "referenced_type" : "_ZTIx"
+    }
+   ],
+   "linker_set_key" : "_ZTIN7android25InputConsumerNoResampling17TimelinePublisher8TimelineE",
+   "name" : "android::InputConsumerNoResampling::TimelinePublisher::Timeline",
+   "size" : 20,
+   "source_file" : "frameworks/native/include/input/InputConsumerNoResampling.h"
+  },
+  {
+   "alignment" : 4,
+   "base_specifiers" :
+   [
+    {
+     "referenced_type" : "_ZTIN7android14MessageHandlerE"
+    }
+   ],
+   "fields" :
+   [
+    {
+     "access" : "private",
+     "field_name" : "mConsumer",
+     "field_offset" : 32,
+     "referenced_type" : "_ZTIPN7android25InputConsumerNoResamplingE"
+    },
+    {
+     "access" : "private",
+     "field_name" : "mLooper",
+     "field_offset" : 64,
+     "referenced_type" : "_ZTIN7android2spINS_6LooperEEE"
+    },
+    {
+     "access" : "private",
+     "field_name" : "mLock",
+     "field_offset" : 96,
+     "referenced_type" : "_ZTINSt3__15mutexE"
+    },
+    {
+     "access" : "private",
+     "field_name" : "mPendingTimelineEvents",
+     "field_offset" : 128,
+     "referenced_type" : "_ZTINSt3__16vectorIN7android25InputConsumerNoResampling17TimelinePublisher8TimelineENS_9allocatorIS4_EEEE"
+    }
+   ],
+   "linker_set_key" : "_ZTIN7android25InputConsumerNoResampling17TimelinePublisherE",
+   "name" : "android::InputConsumerNoResampling::TimelinePublisher",
+   "record_kind" : "class",
+   "size" : 36,
+   "source_file" : "frameworks/native/include/input/InputConsumerNoResampling.h",
+   "vtable_components" :
+   [
+    {
+     "component_value" : 28,
+     "kind" : "vbase_offset"
+    },
+    {
+     "kind" : "offset_to_top"
+    },
+    {
+     "kind" : "rtti",
+     "mangled_component_name" : "_ZTIN7android25InputConsumerNoResampling17TimelinePublisherE"
+    },
+    {
+     "kind" : "complete_dtor_pointer",
+     "mangled_component_name" : "_ZN7android25InputConsumerNoResampling17TimelinePublisherD1Ev"
+    },
+    {
+     "kind" : "deleting_dtor_pointer",
+     "mangled_component_name" : "_ZN7android25InputConsumerNoResampling17TimelinePublisherD0Ev"
+    },
+    {
+     "mangled_component_name" : "_ZN7android25InputConsumerNoResampling17TimelinePublisher13handleMessageERKNS_7MessageE"
+    },
+    {
+     "kind" : "vcall_offset"
+    },
+    {
+     "kind" : "vcall_offset"
+    },
+    {
+     "kind" : "vcall_offset"
+    },
+    {
+     "kind" : "vcall_offset"
+    },
+    {
+     "component_value" : -28,
+     "kind" : "vcall_offset"
+    },
+    {
+     "component_value" : -28,
+     "kind" : "offset_to_top"
+    },
+    {
+     "kind" : "rtti",
+     "mangled_component_name" : "_ZTIN7android25InputConsumerNoResampling17TimelinePublisherE"
+    },
+    {
+     "kind" : "complete_dtor_pointer",
+     "mangled_component_name" : "_ZTv0_n12_N7android25InputConsumerNoResampling17TimelinePublisherD1Ev"
+    },
+    {
+     "kind" : "deleting_dtor_pointer",
+     "mangled_component_name" : "_ZTv0_n12_N7android25InputConsumerNoResampling17TimelinePublisherD0Ev"
+    },
+    {
+     "mangled_component_name" : "_ZN7android7RefBase10onFirstRefEv"
+    },
+    {
+     "mangled_component_name" : "_ZN7android7RefBase15onLastStrongRefEPKv"
+    },
+    {
+     "mangled_component_name" : "_ZN7android7RefBase20onIncStrongAttemptedEjPKv"
+    },
+    {
+     "mangled_component_name" : "_ZN7android7RefBase13onLastWeakRefEPKv"
+    }
+   ]
+  },
+  {
    "access" : "private",
    "alignment" : 8,
    "base_specifiers" :
@@ -23481,18 +23817,18 @@
     {
      "access" : "private",
      "field_name" : "mChannel",
-     "referenced_type" : "_ZTINSt3__110shared_ptrIN7android12InputChannelEEE"
+     "referenced_type" : "_ZTINSt3__110unique_ptrIN7android12InputChannelENS_14default_deleteIS2_EEEE"
     },
     {
      "access" : "private",
      "field_name" : "mLooper",
-     "field_offset" : 64,
+     "field_offset" : 32,
      "referenced_type" : "_ZTIN7android2spINS_6LooperEEE"
     },
     {
      "access" : "private",
      "field_name" : "mCallbacks",
-     "field_offset" : 96,
+     "field_offset" : 64,
      "referenced_type" : "_ZTIRN7android22InputConsumerCallbacksE"
     },
     {
@@ -23503,51 +23839,75 @@
     },
     {
      "access" : "private",
-     "field_name" : "mResamplers",
+     "field_name" : "mProcessingTraceTag",
      "field_offset" : 320,
+     "referenced_type" : "_ZTINSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE"
+    },
+    {
+     "access" : "private",
+     "field_name" : "mLifetimeTraceTag",
+     "field_offset" : 416,
+     "referenced_type" : "_ZTINSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE"
+    },
+    {
+     "access" : "private",
+     "field_name" : "mLifetimeTraceCookie",
+     "field_offset" : 512,
+     "referenced_type" : "_ZTIi"
+    },
+    {
+     "access" : "private",
+     "field_name" : "mTimelinePublisher",
+     "field_offset" : 544,
+     "referenced_type" : "_ZTIN7android2spINS_25InputConsumerNoResampling17TimelinePublisherEEE"
+    },
+    {
+     "access" : "private",
+     "field_name" : "mResamplers",
+     "field_offset" : 576,
      "referenced_type" : "_ZTINSt3__13mapIiNS_10unique_ptrIN7android9ResamplerENS_14default_deleteIS3_EEEENS_4lessIiEENS_9allocatorINS_4pairIKiS6_EEEEEE"
     },
     {
      "access" : "private",
      "field_name" : "mCallback",
-     "field_offset" : 416,
+     "field_offset" : 672,
      "referenced_type" : "_ZTIN7android2spINS_25InputConsumerNoResampling19LooperEventCallbackEEE"
     },
     {
      "access" : "private",
      "field_name" : "mFdEvents",
-     "field_offset" : 448,
+     "field_offset" : 704,
      "referenced_type" : "_ZTIi"
     },
     {
      "access" : "private",
      "field_name" : "mOutboundQueue",
-     "field_offset" : 480,
+     "field_offset" : 736,
      "referenced_type" : "_ZTINSt3__15queueIN7android12InputMessageENS_5dequeIS2_NS_9allocatorIS2_EEEEEE"
     },
     {
      "access" : "private",
      "field_name" : "mConsumeTimes",
-     "field_offset" : 672,
+     "field_offset" : 928,
      "referenced_type" : "_ZTINSt3__113unordered_mapIjxNS_4hashIjEENS_8equal_toIjEENS_9allocatorINS_4pairIKjxEEEEEE"
     },
     {
      "access" : "private",
      "field_name" : "mBatches",
-     "field_offset" : 832,
+     "field_offset" : 1088,
      "referenced_type" : "_ZTINSt3__13mapIiNS_5queueIN7android12InputMessageENS_5dequeIS3_NS_9allocatorIS3_EEEEEENS_4lessIiEENS5_INS_4pairIKiS8_EEEEEE"
     },
     {
      "access" : "private",
      "field_name" : "mBatchedSequenceNumbers",
-     "field_offset" : 928,
+     "field_offset" : 1184,
      "referenced_type" : "_ZTINSt3__13mapIjNS_6vectorIjNS_9allocatorIjEEEENS_4lessIjEENS2_INS_4pairIKjS4_EEEEEE"
     }
    ],
    "linker_set_key" : "_ZTIN7android25InputConsumerNoResamplingE",
    "name" : "android::InputConsumerNoResampling",
    "record_kind" : "class",
-   "size" : 128,
+   "size" : 160,
    "source_file" : "frameworks/native/include/input/InputConsumerNoResampling.h"
   },
   {
@@ -23643,14 +24003,14 @@
     {
      "access" : "private",
      "field_name" : "mTouchModeEvent",
-     "field_offset" : 3936,
+     "field_offset" : 3968,
      "referenced_type" : "_ZTIN7android14TouchModeEventE"
     }
    ],
    "linker_set_key" : "_ZTIN7android29PreallocatedInputEventFactoryE",
    "name" : "android::PreallocatedInputEventFactory",
    "record_kind" : "class",
-   "size" : 548,
+   "size" : 552,
    "source_file" : "frameworks/native/include/input/Input.h",
    "vtable_components" :
    [
@@ -24389,12 +24749,18 @@
      "field_name" : "mY",
      "field_offset" : 480,
      "referenced_type" : "_ZTIf"
+    },
+    {
+     "access" : "protected",
+     "field_name" : "mMetaState",
+     "field_offset" : 512,
+     "referenced_type" : "_ZTIi"
     }
    ],
    "linker_set_key" : "_ZTIN7android9DragEventE",
    "name" : "android::DragEvent",
    "record_kind" : "class",
-   "size" : 64,
+   "size" : 68,
    "source_file" : "frameworks/native/include/input/Input.h",
    "vtable_components" :
    [
