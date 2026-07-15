@@ -235,6 +235,9 @@
    "name" : "adbd_auth_run"
   },
   {
+   "name" : "adbd_auth_send_message"
+  },
+  {
    "name" : "adbd_auth_send_tls_server_port"
   },
   {
@@ -1894,6 +1897,30 @@
    "availability_attrs" :
    [
     {
+     "introduced_major" : 38
+    }
+   ],
+   "function_name" : "adbd_auth_send_message",
+   "linker_set_key" : "adbd_auth_send_message",
+   "parameters" :
+   [
+    {
+     "referenced_type" : "_ZTIP15AdbdAuthContext"
+    },
+    {
+     "referenced_type" : "_ZTIPKh"
+    },
+    {
+     "referenced_type" : "_ZTIm"
+    }
+   ],
+   "return_type" : "_ZTIv",
+   "source_file" : "frameworks/native/libs/adbd_auth/include/adbd_auth.h"
+  },
+  {
+   "availability_attrs" :
+   [
+    {
      "introduced_major" : 37
     }
    ],
@@ -2295,6 +2322,14 @@
   },
   {
    "alignment" : 8,
+   "linker_set_key" : "_ZTIPKh",
+   "name" : "const unsigned char *",
+   "referenced_type" : "_ZTIKh",
+   "size" : 8,
+   "source_file" : "frameworks/native/libs/adbd_auth/include/adbd_auth.h"
+  },
+  {
+   "alignment" : 8,
    "linker_set_key" : "_ZTIPKv",
    "name" : "const void *",
    "referenced_type" : "_ZTIKv",
@@ -2461,6 +2496,15 @@
    "linker_set_key" : "_ZTIKc",
    "name" : "const char",
    "referenced_type" : "_ZTIc",
+   "size" : 1,
+   "source_file" : "frameworks/native/libs/adbd_auth/include/adbd_auth.h"
+  },
+  {
+   "alignment" : 1,
+   "is_const" : true,
+   "linker_set_key" : "_ZTIKh",
+   "name" : "const unsigned char",
+   "referenced_type" : "_ZTIh",
    "size" : 1,
    "source_file" : "frameworks/native/libs/adbd_auth/include/adbd_auth.h"
   },
